@@ -1,0 +1,21 @@
+grpc:
+  server:
+    port: 9090
+    enable-reflection: true
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/stockdb
+    username: stockuser
+    password: stockpass
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 5
+
+  jpa:
+    hibernate:
+      ddl-auto: update   # dev only
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
